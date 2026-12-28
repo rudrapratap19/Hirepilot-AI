@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "HirePilot AI",
+  "version": "0.1.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsokzfWUgu57VaLCTULRlkq5UueVBNCbUOinbYIFtqxJbtL0d4shDk9Ik0Z9oVDaSnB6JyCkQzYUxjipR2WLxXP9E/8STuJ/Lz8tWSdMHlTlxSasz8sCfghvdRQBfx/lQGizBPwLMPgSkH5TzqmFCSNhPUfPwqs+PLUuFogSH1yIEe+WmmW454dXuQqWChPhqe6w0IVGIEi4i0ZcWyxq0ABBatCoaW47N6FKKDF+texuy+gcEVNs7DqsvWw0fQPPer3l9ZPSUbaEKo4FAS1kotgnETmiMYKxcBwdXzsD+khmTLh1u4z0fyKClaF6wYgg/8ewCSOfPE6YiBT86YmFneQIDAQAB",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self' http://127.0.0.1:4317"
+  }
+}

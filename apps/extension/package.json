@@ -1,0 +1,1 @@
+{"name":"@hp/extension","version":"0.1.0","private":true,"type":"module","devDependencies":{"@hp/shared":"^0.1.0","@types/chrome":"^0.3.10","vite":"^8.4.6"}}

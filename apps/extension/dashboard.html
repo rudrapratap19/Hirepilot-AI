@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>HirePilot • Workspace</title>
+  </head>
+  <body>
+    <header>
+      <strong><b>↗</b> HirePilot</strong>
+      <nav id="nav"></nav>
+      <span id="state">Connecting…</span>
+    </header>
+    <main>
+      <div id="notice" role="alert"></div>
+      <section id="pair">
+        <h1>Connect your workspace</h1>
+        <p>
+          Run <code>npm run pair -- --demo</code> for demo mode or
+          <code>npm run pair</code> for personal mode. Paste the token below.
+        </p>
+        <form id="settings">
+          <label
+            >Pairing token<input
+              required
+              type="password"
+              id="token"
+              autocomplete="off" /></label
+          ><button>Pair</button>
+        </form>
+        <button class="secondary" id="retry">Retry connection</button>
+        <button class="secondary" id="clear">Clear pairing</button>
+      </section>
+      <section id="work" hidden>
+        <div class="bar">
+          <h1 id="title"></h1>
+          <select id="campaign" aria-label="Active campaign"></select
+          ><button id="add"></button>
+        </div>
+        <div id="columns">
+          <article>
+            <input
+              id="search"
+              type="search"
+              placeholder="Search records"
+              aria-label="Search records"
+            />
+            <div id="filters"></div>
+            <div id="list"></div>
+          </article>
+          <article id="editor"></article>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/dashboard.ts"></script>
+  </body>
+</html>

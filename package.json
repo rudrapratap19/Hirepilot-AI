@@ -1,0 +1,38 @@
+{
+  "name": "hirepilot",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
+  },
+  "scripts": {
+    "build": "tsc -p packages/shared && tsc -p apps/server && vite build apps/extension",
+    "typecheck": "tsc -p packages/shared && tsc -p apps/server --noEmit && tsc -p apps/extension --noEmit",
+    "lint": "eslint apps packages tests",
+    "test": "tsc -p packages/shared && vitest run apps/server",
+    "test:e2e": "npm run build && playwright test tests",
+    "dev:extension": "tsc -p packages/shared && vite build apps/extension --watch",
+    "dev:server": "tsc -p packages/shared && tsx apps/server/src/cli.ts serve",
+    "db:migrate": "tsc -p packages/shared && tsx apps/server/src/cli.ts migrate",
+    "pair": "tsc -p packages/shared && tsx apps/server/src/cli.ts pair",
+    "seed:demo": "tsc -p packages/shared && tsx apps/server/src/cli.ts seed",
+    "db:backup": "tsc -p packages/shared && tsx apps/server/src/cli.ts backup",
+    "db:restore": "tsc -p packages/shared && tsx apps/server/src/cli.ts restore",
+    "ai:key": "tsc -p packages/shared && tsx apps/server/src/cli.ts key"
+  },
+  "allowScripts": {
+    "better-sqlite3": false,
+    "esbuild": true
+  }
+}
